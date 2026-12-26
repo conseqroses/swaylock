@@ -1,6 +1,6 @@
 # swaylock
 
-minimal swaylock (`swaylock-effects`) configuration using catppuccin mocha pink (`#f38ba8`) as the primary accent.
+simple swaylock (`swaylock-effects`) configuration using catppuccin mocha pink (`#f38ba8`) as the primary accent.
 
 ## details
 - **effects:** screenshot background with `18x18` blur
